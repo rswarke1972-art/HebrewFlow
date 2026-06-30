@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achievements | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2>Achievements</h2>
+  </div>
+
+  <div class="container">
+    <h1>Badges Earned 🏆</h1>
+    <p style="opacity: 0.8; font-size: 14px; margin-bottom: 20px;">
+      Track your learning milestones and achievements.
+    </p>
+
+    <!-- STREAK DISPLAY -->
+    <div class="viewer-card" style="margin-bottom: 20px;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div>
+          <h3 style="color: white; margin: 0;">Current Streak</h3>
+          <p style="opacity: 0.7; font-size: 14px; margin: 5px 0 0 0;">Days of consecutive learning</p>
+        </div>
+        <div style="font-size: 48px;">🔥</div>
+      </div>
+      <h2 id="streakDisplay" style="font-size: 48px; color: #f59e0b; margin: 20px 0 0 0;">0 Days</h2>
+    </div>
+
+    <!-- BADGES GRID -->
+    <div id="badgesGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;"></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="progress.js"></script>
+  <script>
+    const BADGES = [
+      { id: "first_lesson", title: "First Steps 👣", desc: "Open characters index for the first time.", requirement: "visited_chars >= 1" },
+      { id: "character_master", title: "Aleph-Bet Master 🔤", desc: "Unlock 15 letters in any language.", requirement: "total_visited_chars >= 15" },
+      { id: "first_quiz", title: "Curious Mind 🧪", desc: "Finish a quiz session.", requirement: "quizzes_taken >= 1" },
+      { id: "quiz_master", title: "Quiz Champ 🏆", desc: "Get a score of 5 or higher in any quiz.", requirement: "quiz_high_score >= 5" },
+      { id: "first_story", title: "Story Reader 📖", desc: "Finish reading your first story.", requirement: "stories_completed >= 1" },
+      { id: "word_scholar", title: "Word Scholar 🎓", desc: "Mark 20 vocabulary items as known or mastered.", requirement: "total_words_learned >= 20" },
+      { id: "streak_7", title: "Dedication 🔥", desc: "Maintain a 7-day learning streak.", requirement: "streak >= 7" },
+      { id: "streak_30", title: "Unstoppable 🌟", desc: "Maintain a 30-day learning streak.", requirement: "streak >= 30" },
+      { id: "multilingual", title: "Polyglot Explorer 🌍", desc: "Explore characters in both Hebrew and Yiddish.", requirement: "languages_explored >= 2" }
+    ];
+
+    function init() {
+      // Update streak display
+      const streak = getStreakCount();
+      document.getElementById("streakDisplay").innerText = `${streak} Day${streak !== 1 ? 's' : ''}`;
+      
+      // Load badges
+      loadBadges();
+    }
+
+    function loadBadges() {
+      const grid = document.getElementById("badgesGrid");
+      grid.innerHTML = "";
+      
+      BADGES.forEach(badge => {
+        const isUnlocked = localStorage.getItem(`badge_unlocked_${badge.id}`) === "true";
+        
+        const card = document.createElement("div");
+        card.className = "viewer-card";
+        card.style.padding = "20px";
+        card.style.opacity = isUnlocked ? "1" : "0.5";
+        card.style.border = isUnlocked ? "2px solid #22c55e" : "1px solid var(--card-border)";
+        
+        card.innerHTML = `
+          <div style="font-size: 48px; margin-bottom: 10px;">${isUnlocked ? badge.title.split(" ").slice(-1)[0] : "🔒"}</div>
+          <h3 style="color: ${isUnlocked ? "#22c55e" : "white"}; margin: 0 0 8px 0;">${badge.title}</h3>
+          <p style="font-size: 13px; opacity: 0.8; margin: 0;">${badge.desc}</p>
+        `;
+        
+        grid.appendChild(card);
+      });
+    }
+
+    function goBack() {
+      window.location.href = "index.html";
+    }
+
+    init();
+  </script>
+
+</body>
+</html>

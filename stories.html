@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stories | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <button class="back-btn" onclick="goBack()">← Back</button>
+  <h2 id="langTitle">Language</h2>
+</div>
+
+<div class="container">
+  <h2>📖 Stories</h2>
+
+  <div id="storyList"></div>
+</div>
+
+<script src="config.js"></script>
+<script src="stories.js"></script>
+
+<script>
+function goBack() {
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

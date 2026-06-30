@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentence Builder | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2 id="langTitle">Language</h2>
+  </div>
+
+  <div class="container">
+    <h1>Sentence Builder ✍️</h1>
+    <p style="opacity: 0.8; font-size: 14px; margin-bottom: 20px;">
+      Build sentences by arranging words in the correct order.
+    </p>
+
+    <div id="sentenceDisplay" class="drop-zone">
+      <span style="opacity: 0.5;">Drag words here to build a sentence</span>
+    </div>
+
+    <div id="wordBank" class="word-bank"></div>
+
+    <div style="display: flex; gap: 10px; justify-content: center; margin-top: 20px;">
+      <button onclick="checkSentence()" class="action-btn">Check Answer</button>
+      <button onclick="resetSentence()" style="background: #ef4444;">Reset</button>
+    </div>
+
+    <p id="result" style="margin-top: 20px; font-size: 18px; font-weight: bold;"></p>
+
+    <button onclick="nextSentence()" style="margin-top: 20px;">Next Sentence</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="sentence.js"></script>
+
+  <script>
+    function goBack() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>

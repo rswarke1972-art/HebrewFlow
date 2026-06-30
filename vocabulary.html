@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocabulary Mastery | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2 id="langTitle">Language</h2>
+  </div>
+
+  <div class="container">
+    <h1>Vocabulary Mastery 📊</h1>
+    <p style="opacity: 0.8; font-size: 14px; margin-bottom: 20px;">
+      Manage your vocabulary learning progress.
+    </p>
+
+    <!-- FILTER BUTTONS -->
+    <div class="tense-buttons" style="margin-bottom: 20px;">
+      <button onclick="filterVocab('all')" id="btnAll">All</button>
+      <button onclick="filterVocab('new')" id="btnNew">New</button>
+      <button onclick="filterVocab('learning')" id="btnLearning">Learning</button>
+      <button onclick="filterVocab('known')" id="btnKnown">Known</button>
+      <button onclick="filterVocab('mastered')" id="btnMastered">Mastered</button>
+    </div>
+
+    <!-- STATS -->
+    <div class="viewer-card" style="margin-bottom: 20px;">
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; text-align: center;">
+        <div>
+          <span id="statNew" style="font-size: 20px; font-weight: bold; color: white;">0</span>
+          <p style="font-size: 12px; opacity: 0.7;">New</p>
+        </div>
+        <div>
+          <span id="statLearning" style="font-size: 20px; font-weight: bold; color: #f59e0b;">0</span>
+          <p style="font-size: 12px; opacity: 0.7;">Learning</p>
+        </div>
+        <div>
+          <span id="statKnown" style="font-size: 20px; font-weight: bold; color: #38bdf8;">0</span>
+          <p style="font-size: 12px; opacity: 0.7;">Known</p>
+        </div>
+        <div>
+          <span id="statMastered" style="font-size: 20px; font-weight: bold; color: #22c55e;">0</span>
+          <p style="font-size: 12px; opacity: 0.7;">Mastered</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- VOCAB LIST -->
+    <div id="vocabList"></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script>
+    let data = {};
+    let currentLang = "";
+    let currentFilter = "all";
+
+    async function init() {
+      try {
+        data = await loadLanguageData();
+        currentLang = data.language.toLowerCase();
+        document.getElementById("langTitle").innerText = data.language;
+        
+        loadVocabulary();
+      } catch (err) {
+        console.error("Error loading:", err);
+      }
+    }
+
+    init();
+
+    function filterVocab(filter) {
+      currentFilter = filter;
+      
+      // Update button styles
+      const buttons = document.querySelectorAll(".tense-buttons button");
+      buttons.forEach(btn => {
+        btn.style.background = "rgba(30, 41, 59, 0.6)";
+        btn.style.color = "var(--text-primary)";
+      });
+      
+      const activeBtn = document.getElementById(`btn${filter.charAt(0).toUpperCase() + filter.slice(1)}`);
+      if (activeBtn) {
+        activeBtn.style.background = "#3b82f6";
+        activeBtn.style.color = "white";
+      }
+      
+      loadVocabulary();
+    }
+
+    function loadVocabulary() {
+      const vocabList = document.getElementById("vocabList");
+      vocabList.innerHTML = "";
+      
+      if (!data.vocabulary) {
+        vocabList.innerHTML = "<p>No vocabulary available.</p>";
+        return;
+      }
+
+      let stats = { new: 0, learning: 0, known: 0, mastered: 0 };
+
+      data.vocabulary.forEach(vocab => {
+        const mastery = getWordMastery(currentLang, vocab.word);
+        stats[mastery]++;
+
+        if (currentFilter !== "all" && mastery !== currentFilter) return;
+
+        const card = document.createElement("div");
+        card.className = "result-card";
+        card.innerHTML = `
+          <h2>${vocab.word}</h2>
+          <p>${vocab.sound} - ${vocab.meaning}</p>
+          <small>${mastery}</small>
+        `;
+        vocabList.appendChild(card);
+      });
+
+      // Update stats
+      document.getElementById("statNew").innerText = stats.new;
+      document.getElementById("statLearning").innerText = stats.learning;
+      document.getElementById("statKnown").innerText = stats.known;
+      document.getElementById("statMastered").innerText = stats.mastered;
+    }
+
+    function goBack() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>

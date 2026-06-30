@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Character Viewer | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2 id="langTitle">Language</h2>
+  </div>
+
+  <div class="container">
+    <h1 id="charDisplay">-</h1>
+    <h2 id="infoDisplay">-</h2>
+
+    <div id="details"></div>
+
+    <!-- SVG CHARACTER DISPLAY -->
+    <svg id="character" width="200" height="200" viewBox="0 0 100 100" style="margin: 20px auto; display: block;"></svg>
+
+    <!-- SOUND BUTTON -->
+    <button onclick="playSound()">🔊 Play Sound</button>
+
+    <!-- WRITING CANVAS -->
+    <div class="viewer-card" style="margin-top: 30px;">
+      <h3 style="color: white; margin-bottom: 15px;">Writing Practice</h3>
+      
+      <div style="position: relative; width: 300px; height: 300px; margin: 0 auto;">
+        <div id="canvasTraceRef" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; font-size: 150px; color: rgba(255,255,255,0.1); pointer-events: none;">-</div>
+        <canvas id="writingCanvas" width="300" height="300" style="border: 2px solid rgba(255,255,255,0.2); border-radius: 12px; background: rgba(15,23,42,0.5); cursor: crosshair;"></canvas>
+      </div>
+
+      <div style="display: flex; gap: 10px; justify-content: center; margin-top: 15px;">
+        <button id="toggleTraceBtn" onclick="toggleTraceRef()" style="width: auto; padding: 8px 16px; font-size: 14px;">Hide Guide</button>
+        <button onclick="clearCanvas()" style="width: auto; padding: 8px 16px; font-size: 14px; background: #ef4444;">Clear</button>
+      </div>
+
+      <div style="margin-top: 15px;">
+        <label style="color: #94a3b8; font-size: 14px;">Speed: </label>
+        <input type="range" id="speedRange" min="0.5" max="2" step="0.1" value="1" style="width: 150px; display: inline-block; vertical-align: middle;">
+      </div>
+    </div>
+  </div>
+
+  <!-- IMPORTANT -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+
+  <script>
+    function goBack() {
+      window.location.href = "characters.html";
+    }
+  </script>
+
+</body>
+</html>

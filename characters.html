@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Characters | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2 id="langTitle">Language</h2>
+  </div>
+
+  <div class="container">
+    <h1>Letters & Aleph-Bet 🔤</h1>
+
+    <!-- Consonants -->
+    <h2>Consonants</h2>
+    <div id="consonantList"></div>
+
+    <div id="uyirmeiSection">
+  <h2>Letter Combinations</h2>
+  <div id="uyirmeiList"></div>
+</div>
+
+  </div>
+
+  <!-- IMPORTANT -->
+  <script src="config.js"></script>
+  <script src="characters.js"></script>
+
+  <script>
+    function goBack() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>

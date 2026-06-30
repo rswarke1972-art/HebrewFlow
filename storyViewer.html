@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Story Viewer | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2 id="storyTitle">Story</h2>
+  </div>
+
+  <div class="container">
+    <h1 id="storyTitle">📖 Story</h1>
+    <div class="progress-container" style="margin: 15px auto; max-width: 400px;">
+      <div class="progress-bar-bg" style="background: #334155; height: 10px; border-radius: 5px; overflow: hidden;">
+        <div id="progressBar" style="background: #22c55e; height: 100%; width: 0%; transition: width 0.3s;"></div>
+      </div>
+      <p id="progress" style="margin-top: 5px; font-size: 14px; opacity: 0.8;">Progress: 0%</p>
+    </div>
+
+    <div id="storyContainer" class="story-container"></div>
+    
+    <button id="completeBtn" onclick="markComplete()" style="margin-top: 20px;">
+      ✓ Mark as Complete
+    </button>
+  </div>
+
+  <div id="popup" style="
+    position:absolute;
+    display:none;
+    background:#111;
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    z-index:1000;
+  "></div>
+
+  <script src="config.js"></script>
+  <script src="storyViewer.js"></script>
+
+  <script>
+    function goBack() {
+      window.location.href = "stories.html";
+    }
+  </script>
+
+</body>
+</html>

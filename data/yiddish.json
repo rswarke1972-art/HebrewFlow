@@ -1,0 +1,634 @@
+{
+  "language": "Yiddish",
+
+  "consonants": [
+    {
+      "full": "א",
+      "sound": "alef",
+      "examples": {
+        "full": {
+          "word": "אַבע",
+          "sound": "abe",
+          "meaning": "father"
+        }
+      }
+    },
+    {
+      "full": "ב",
+      "sound": "bes",
+      "examples": {
+        "full": {
+          "word": "ברודער",
+          "sound": "bruder",
+          "meaning": "brother"
+        }
+      }
+    },
+    {
+      "full": "ג",
+      "sound": "giml",
+      "examples": {
+        "full": {
+          "word": "גוט",
+          "sound": "gut",
+          "meaning": "good"
+        }
+      }
+    },
+    {
+      "full": "ד",
+      "sound": "daled",
+      "examples": {
+        "full": {
+          "word": "דאָך",
+          "sound": "doch",
+          "meaning": "however"
+        }
+      }
+    },
+    {
+      "full": "ה",
+      "sound": "hey",
+      "examples": {
+        "full": {
+          "word": "העלא",
+          "sound": "heyla",
+          "meaning": "hello"
+        }
+      }
+    },
+    {
+      "full": "ו",
+      "sound": "vov",
+      "examples": {
+        "full": {
+          "word": "וואָסער",
+          "sound": "vaser",
+          "meaning": "water"
+        }
+      }
+    },
+    {
+      "full": "ז",
+      "sound": "zayin",
+      "examples": {
+        "full": {
+          "word": "זיסט",
+          "sound": "zist",
+          "meaning": "sweet"
+        }
+      }
+    },
+    {
+      "full": "ח",
+      "sound": "ches",
+      "examples": {
+        "full": {
+          "word": "חײם",
+          "sound": "chayim",
+          "meaning": "life"
+        }
+      }
+    },
+    {
+      "full": "ט",
+      "sound": "tes",
+      "examples": {
+        "full": {
+          "word": "טאַטע",
+          "sound": "tate",
+          "meaning": "father"
+        }
+      }
+    },
+    {
+      "full": "י",
+      "sound": "yud",
+      "examples": {
+        "full": {
+          "word": "ייִדיש",
+          "sound": "yidish",
+          "meaning": "Yiddish"
+        }
+      }
+    },
+    {
+      "full": "כ",
+      "sound": "khof",
+      "examples": {
+        "full": {
+          "word": "כלם",
+          "sound": "klem",
+          "meaning": "all"
+        }
+      }
+    },
+    {
+      "full": "ל",
+      "sound": "lamed",
+      "examples": {
+        "full": {
+          "word": "ליבע",
+          "sound": "libe",
+          "meaning": "love"
+        }
+      }
+    },
+    {
+      "full": "מ",
+      "sound": "mem",
+      "examples": {
+        "full": {
+          "word": "מאַמע",
+          "sound": "mame",
+          "meaning": "mother"
+        }
+      }
+    },
+    {
+      "full": "נ",
+      "sound": "nun",
+      "examples": {
+        "full": {
+          "word": "נײַן",
+          "sound": "nayn",
+          "meaning": "no"
+        }
+      }
+    },
+    {
+      "full": "ס",
+      "sound": "samekh",
+      "examples": {
+        "full": {
+          "word": "זעלבער",
+          "sound": "zelber",
+          "meaning": "silver"
+        }
+      }
+    },
+    {
+      "full": "ע",
+      "sound": "ayin",
+      "examples": {
+        "full": {
+          "word": "עס",
+          "sound": "es",
+          "meaning": "it"
+        }
+      }
+    },
+    {
+      "full": "פ",
+      "sound": "pey",
+      "examples": {
+        "full": {
+          "word": "פֿרײַנד",
+          "sound": "frend",
+          "meaning": "friend"
+        }
+      }
+    },
+    {
+      "full": "צ",
+      "sound": "tsadek",
+      "examples": {
+        "full": {
+          "word": "צײַט",
+          "sound": "tsayt",
+          "meaning": "time"
+        }
+      }
+    },
+    {
+      "full": "ק",
+      "sound": "kuf",
+      "examples": {
+        "full": {
+          "word": "קינד",
+          "sound": "kind",
+          "meaning": "child"
+        }
+      }
+    },
+    {
+      "full": "ר",
+      "sound": "reysh",
+      "examples": {
+        "full": {
+          "word": "רויט",
+          "sound": "royt",
+          "meaning": "red"
+        }
+      }
+    },
+    {
+      "full": "ש",
+      "sound": "shin",
+      "examples": {
+        "full": {
+          "word": "שלאָם",
+          "sound": "sholem",
+          "meaning": "peace"
+        }
+      }
+    },
+    {
+      "full": "ת",
+      "sound": "tov",
+      "examples": {
+        "full": {
+          "word": "תאָג",
+          "sound": "tog",
+          "meaning": "day"
+        }
+      }
+    }
+  ],
+
+  "vowelSigns": {
+    "a": "ַ",
+    "e": "ֶ",
+    "i": "ִ",
+    "o": "ֹ",
+    "u": "ֻ"
+  },
+
+  "vocabulary": [
+    { "word": "גוט", "sound": "gut", "meaning": "good" },
+    { "word": "שלעכט", "sound": "shlecht", "meaning": "bad" },
+    { "word": "יא", "sound": "yo", "meaning": "yes" },
+    { "word": "נײַן", "sound": "nayn", "meaning": "no" },
+    { "word": "איך", "sound": "ikh", "meaning": "I" },
+    { "word": "דו", "sound": "du", "meaning": "you" },
+    { "word": "ער", "sound": "er", "meaning": "he" },
+    { "word": "זי", "sound": "zi", "meaning": "she" },
+    { "word": "מיר", "sound": "mir", "meaning": "we" },
+    { "word": "איר", "sound": "ir", "meaning": "you (plural)" },
+    { "word": "זיי", "sound": "zey", "meaning": "they" },
+    { "word": "שלום", "sound": "sholem", "meaning": "peace/hello" },
+    { "word": "דאַנקע", "sound": "danke", "meaning": "thank you" },
+    { "word": "ביטע", "sound": "bitt", "meaning": "please" },
+    { "word": "טאַטע", "sound": "tate", "meaning": "father" },
+    { "word": "מאַמע", "sound": "mame", "meaning": "mother" },
+    { "word": "קינד", "sound": "kind", "meaning": "child" },
+    { "word": "פֿרײַנד", "sound": "frend", "meaning": "friend" },
+    { "word": "ליבע", "sound": "libe", "meaning": "love" },
+    { "word": "האָרץ", "sound": "harts", "meaning": "heart" }
+  ],
+
+  "sentences": [
+    {
+      "yiddish": "וואָס מאכסטו?",
+      "transliteration": "Vos makhtu?",
+      "english": "How are you?",
+      "words": ["וואָס", "מאַכסטו"]
+    },
+    {
+      "yiddish": "איך לערנע ייִדיש",
+      "transliteration": "Ikh lerne Yidish",
+      "english": "I am learning Yiddish",
+      "words": ["איך", "לערנע", "ייִדיש"]
+    },
+    {
+      "yiddish": "איך האָב אַ הונט",
+      "transliteration": "Ikh hob a hunt",
+      "english": "I have a dog",
+      "words": ["איך", "האָב", "אַ", "הונט"]
+    },
+    {
+      "yiddish": "הײַנט איז אַ גוטער טאָג",
+      "transliteration": "Haynt iz a guter tog",
+      "english": "Today is a good day",
+      "words": ["הײַנט", "איז", "אַ", "גוטער", "טאָג"]
+    },
+    {
+      "yiddish": "איך האַט גערן עסן",
+      "transliteration": "Ikh hot gern esn",
+      "english": "I love to eat",
+      "words": ["איך", "האַט", "גערן", "עסן"]
+    },
+    {
+      "yiddish": "וו איז דײַן הויז?",
+      "transliteration": "Vu iz dayn hoyz?",
+      "english": "Where is your house?",
+      "words": ["וו", "איז", "דײַן", "הויז"]
+    },
+    {
+      "yiddish": "מײַן הויז איז גרויס",
+      "transliteration": "Mayn hoyz iz groys",
+      "english": "My house is big",
+      "words": ["מײַן", "הויז", "איז", "גרויס"]
+    },
+    {
+      "yiddish": "איך וויל גיין היים",
+      "transliteration": "Ikh vil geyn haym",
+      "english": "I want to go home",
+      "words": ["איך", "וויל", "גיין", "היים"]
+    },
+    {
+      "yiddish": "דאָס וואָסער איז קאַלט",
+      "transliteration": "Dos vaser iz kalt",
+      "english": "The water is cold",
+      "words": ["דאָס", "וואָסער", "איז", "קאַלט"]
+    },
+    {
+      "yiddish": "איך טרינק וואָסער",
+      "transliteration": "Ikh trink vaser",
+      "english": "I drink water",
+      "words": ["איך", "טרינק", "וואָסער"]
+    },
+    {
+      "yiddish": "מײַן פֿרײַנד איז גוט",
+      "transliteration": "Mayn frend iz gut",
+      "english": "My friend is good",
+      "words": ["מײַן", "פֿרײַנד", "איז", "גוט"]
+    },
+    {
+      "yiddish": "מיר גיין צו שול",
+      "transliteration": "Mir geyn tsu shul",
+      "english": "We go to school",
+      "words": ["מיר", "גיין", "צו", "שול"]
+    },
+    {
+      "yiddish": "דאָס בוך איז אינטערעסאַנט",
+      "transliteration": "Das bukh iz interesant",
+      "english": "The book is interesting",
+      "words": ["דאָס", "בוך", "איז", "אינטערעסאַנט"]
+    },
+    {
+      "yiddish": "איך לייע אַ בוך",
+      "transliteration": "Ikh lie a bukh",
+      "english": "I read a book",
+      "words": ["איך", "לייע", "אַ", "בוך"]
+    },
+    {
+      "yiddish": "די זון שיינט",
+      "transliteration": "Di zun shaynt",
+      "english": "The sun shines",
+      "words": ["די", "זון", "שיינט"]
+    },
+    {
+      "yiddish": "דער לבנה איז שיין",
+      "transliteration": "Der levane iz sheyn",
+      "english": "The moon is beautiful",
+      "words": ["דער", "לבנה", "איז", "שיין"]
+    }
+  ],
+
+  "stories": {
+    "story1": {
+      "title": "The Family",
+      "content": [
+        { "word": "דאָס", "sound": "dos", "meaning": "this" },
+        { "word": "איז", "sound": "iz", "meaning": "is" },
+        { "word": "מײַנע", "sound": "mayne", "meaning": "my" },
+        { "word": "משפּחה", "sound": "mishpokhe", "meaning": "family" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "מײַן", "sound": "mayn", "meaning": "my" },
+        { "word": "טאַטע", "sound": "tate", "meaning": "father" },
+        { "word": "אַרבעט", "sound": "arbets", "meaning": "works" },
+        { "word": "אין", "sound": "in", "meaning": "in" },
+        { "word": "אַן", "sound": "an", "meaning": "an" },
+        { "word": "אָפיס", "sound": "ofis", "meaning": "office" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "מײַנע", "sound": "mayne", "meaning": "my" },
+        { "word": "מאַמע", "sound": "mame", "meaning": "mother" },
+        { "word": "קאָכט", "sound": "kokht", "meaning": "cooks" },
+        { "word": "די", "sound": "di", "meaning": "the" },
+        { "word": "מאַלצײַט", "sound": "moltsayt", "meaning": "meal" },
+        { "word": "אין", "sound": "in", "meaning": "in" },
+        { "word": "קיך", "sound": "kikh", "meaning": "kitchen" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "האָב", "sound": "hob", "meaning": "have" },
+        { "word": "אַ", "sound": "a", "meaning": "a" },
+        { "word": "ברודער", "sound": "bruder", "meaning": "brother" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "אַ", "sound": "a", "meaning": "a" },
+        { "word": "שוועסטער", "sound": "shvester", "meaning": "sister" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "מיר", "sound": "mir", "meaning": "we" },
+        { "word": "האָבן", "sound": "hoben", "meaning": "have" },
+        { "word": "ליבע", "sound": "libe", "meaning": "love" },
+        { "word": "פֿאַר", "sound": "far", "meaning": "for" },
+        { "word": "ער", "sound": "der", "meaning": "the" },
+        { "word": "משפּחה", "sound": "mishpokhe", "meaning": "family" },
+        { "word": "זייער", "sound": "zeyer", "meaning": "our" },
+        { "word": "זייער", "sound": "zeyr", "meaning": "very" },
+        { "word": "ֿיל", "sound": "fil", "meaning": "much" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story2": {
+      "title": "At the Market",
+      "content": [
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "גיי", "sound": "gey", "meaning": "go" },
+        { "word": "צו", "sound": "tsu", "meaning": "to" },
+        { "word": "דעם", "sound": "dem", "meaning": "the" },
+        { "word": "מאַרק", "sound": "mark", "meaning": "market" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "דער", "sound": "der", "meaning": "the" },
+        { "word": "מאַרק", "sound": "mark", "meaning": "market" },
+        { "word": "איז", "sound": "iz", "meaning": "is" },
+        { "word": "ֿול", "sound": "ful", "meaning": "full" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "בעזיק", "sound": "bezik", "meaning": "busy" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "קויף", "sound": "koyf", "meaning": "buy" },
+        { "word": "עפּלען", "sound": "epln", "meaning": "apples" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "ברויט", "sound": "broyt", "meaning": "bread" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "די", "sound": "di", "meaning": "the" },
+        { "word": "עפּלען", "sound": "epln", "meaning": "apples" },
+        { "word": "זענען", "sound": "zaynen", "meaning": "are" },
+        { "word": "גרין", "sound": "grin", "meaning": "green" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "געשמאַק", "sound": "gshmak", "meaning": "tasty" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "דאָס", "sound": "dos", "meaning": "the" },
+        { "word": "ברויט", "sound": "broyt", "meaning": "bread" },
+        { "word": "איז", "sound": "iz", "meaning": "is" },
+        { "word": "פֿריש", "sound": "frish", "meaning": "fresh" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "וואָרעם", "sound": "varem", "meaning": "warm" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "באַצאַל", "sound": "batsal", "meaning": "pay" },
+        { "word": "עלט", "sound": "gelt", "meaning": "money" },
+        { "word": "צו", "sound": "tsu", "meaning": "to" },
+        { "word": "דעם", "sound": "dem", "meaning": "the" },
+        { "word": "קויפער", "sound": "koyfer", "meaning": "seller" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story3": {
+      "title": "Shabbat",
+      "content": [
+        { "word": "הײַנט", "sound": "haynt", "meaning": "today" },
+        { "word": "איז", "sound": "iz", "meaning": "is" },
+        { "word": "שבת", "sound": "shabes", "meaning": "Shabbat" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "שבת", "sound": "shabes", "meaning": "Shabbat" },
+        { "word": "איז", "sound": "iz", "meaning": "is" },
+        { "word": "אַ", "sound": "a", "meaning": "a" },
+        { "word": "אָג", "sound": "tog", "meaning": "day" },
+        { "word": "פֿון", "sound": "fun", "meaning": "of" },
+        { "word": "רוה", "sound": "ruhe", "meaning": "rest" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "מיר", "sound": "mir", "meaning": "we" },
+        { "word": "עסן", "sound": "esn", "meaning": "eat" },
+        { "word": "י", "sound": "di", "meaning": "the" },
+        { "word": "מאַלצײַט", "sound": "moltsayt", "meaning": "meal" },
+        { "word": "צוזאַמען", "sound": "tzuzamen", "meaning": "together" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "מיר", "sound": "mir", "meaning": "we" },
+        { "word": "לעכטן", "sound": "lekhtn", "meaning": "light" },
+        { "word": "ליכט", "sound": "likht", "meaning": "candles" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "זינגען", "sound": "zingen", "meaning": "sing" },
+        { "word": "לידער", "sound": "lider", "meaning": "songs" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "די", "sound": "di", "meaning": "the" },
+        { "word": "משפּחה", "sound": "mishpokhe", "meaning": "family" },
+        { "word": "זיצט", "sound": "zitzt", "meaning": "sits" },
+        { "word": "צוזאַמען", "sound": "tzuzamen", "meaning": "together" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "רעדט", "sound": "redt", "meaning": "talks" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "שבת", "sound": "shabes", "meaning": "Shabbat" },
+        { "word": "איז", "sound": "iz", "meaning": "is" },
+        { "word": "שלאָם", "sound": "sholem", "meaning": "peace" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "ליבע", "sound": "libe", "meaning": "love" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story4": {
+      "title": "A Day at School",
+      "content": [
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "שטיי אויף", "sound": "shtey oyf", "meaning": "get up" },
+        { "word": "אין", "sound": "in", "meaning": "in" },
+        { "word": "דעם", "sound": "dem", "meaning": "the" },
+        { "word": "מארגן", "sound": "morgn", "meaning": "morning" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "גיי", "sound": "gey", "meaning": "go" },
+        { "word": "צו", "sound": "tsu", "meaning": "to" },
+        { "word": "שול", "sound": "shul", "meaning": "school" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "דער", "sound": "der", "meaning": "the" },
+        { "word": "לערער", "sound": "lerer", "meaning": "teacher" },
+        { "word": "לערנט", "sound": "lernt", "meaning": "teaches" },
+        { "word": "אונז", "sound": "uns", "meaning": "us" },
+        { "word": "יִדיש", "sound": "yidish", "meaning": "Yiddish" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "מיר", "sound": "mir", "meaning": "we" },
+        { "word": "שרייבן", "sound": "shraybn", "meaning": "write" },
+        { "word": "אין", "sound": "in", "meaning": "in" },
+        { "word": "אַ", "sound": "a", "meaning": "a" },
+        { "word": "העפטן", "sound": "heftn", "meaning": "notebook" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "י", "sound": "di", "meaning": "the" },
+        { "word": "ֿריינד", "sound": "frynd", "meaning": "friends" },
+        { "word": "פֿון", "sound": "fun", "meaning": "of" },
+        { "word": "מיר", "sound": "mir", "meaning": "my" },
+        { "word": "זענען", "sound": "zaynen", "meaning": "are" },
+        { "word": "וט", "sound": "gut", "meaning": "good" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "מיר", "sound": "mir", "meaning": "we" },
+        { "word": "שפּילן", "sound": "shpiln", "meaning": "play" },
+        { "word": "אין", "sound": "in", "meaning": "in" },
+        { "word": "ער", "sound": "der", "meaning": "the" },
+        { "word": "פּאוזע", "sound": "pauze", "meaning": "break" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story5": {
+      "title": "In the Park",
+      "content": [
+        { "word": "דער", "sound": "der", "meaning": "the" },
+        { "word": "פּאַרק", "sound": "park", "meaning": "park" },
+        { "word": "איז", "sound": "iz", "meaning": "is" },
+        { "word": "שיין", "sound": "sheyn", "meaning": "beautiful" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "עס", "sound": "es", "meaning": "there" },
+        { "word": "זענען", "sound": "zaynen", "meaning": "are" },
+        { "word": "פֿיל", "sound": "fil", "meaning": "many" },
+        { "word": "ביימער", "sound": "beymer", "meaning": "trees" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "פֿלאַווערס", "sound": "flayers", "meaning": "flowers" },
+        { "word": "פֿארבן", "sound": "farbn", "meaning": "colored" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "גיי", "sound": "gey", "meaning": "walk" },
+        { "word": "מיט", "sound": "mit", "meaning": "with" },
+        { "word": "דעם", "sound": "dem", "meaning": "the" },
+        { "word": "הונט", "sound": "hunt", "meaning": "dog" },
+        { "word": "פֿון", "sound": "fun", "meaning": "of" },
+        { "word": "מיר", "sound": "mir", "meaning": "my" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "דער", "sound": "der", "meaning": "the" },
+        { "word": "הונט", "sound": "hunt", "meaning": "dog" },
+        { "word": "רענט", "sound": "rent", "meaning": "runs" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "האָפּט", "sound": "hopt", "meaning": "jumps" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "קינדער", "sound": "kinder", "meaning": "children" },
+        { "word": "שפּילן", "sound": "shpiln", "meaning": "play" },
+        { "word": "אין", "sound": "in", "meaning": "in" },
+        { "word": "דער", "sound": "der", "meaning": "the" },
+        { "word": "גראַז", "sound": "graz", "meaning": "grass" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "די", "sound": "di", "meaning": "the" },
+        { "word": "זון", "sound": "zun", "meaning": "sun" },
+        { "word": "שיינט", "sound": "shaynt", "meaning": "shines" },
+        { "word": "אין", "sound": "in", "meaning": "in" },
+        { "word": "דער", "sound": "der", "meaning": "the" },
+        { "word": "הימל", "sound": "himl", "meaning": "sky" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story6": {
+      "title": "Cooking Dinner",
+      "content": [
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "קאָך", "sound": "kokh", "meaning": "cook" },
+        { "word": "י", "sound": "di", "meaning": "the" },
+        { "word": "פּנדמאָלצײַט", "sound": "ofendmoltsayt", "meaning": "evening meal" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "שנייד", "sound": "shneyd", "meaning": "cut" },
+        { "word": "גרינס", "sound": "grins", "meaning": "vegetables" },
+        { "word": "פֿאַר", "sound": "far", "meaning": "for" },
+        { "word": "דעם", "sound": "dem", "meaning": "the" },
+        { "word": "זאַלאַט", "sound": "zalat", "meaning": "salad" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "איך", "sound": "ikh", "meaning": "I" },
+        { "word": "מאַכן", "sound": "makhn", "meaning": "prepare" },
+        { "word": "אָס", "sound": "dos", "meaning": "the" },
+        { "word": "פֿלייש", "sound": "fleysh", "meaning": "meat" },
+        { "word": "אין", "sound": "in", "meaning": "in" },
+        { "word": "דער", "sound": "der", "meaning": "the" },
+        { "word": "אװן", "sound": "ofn", "meaning": "oven" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "דער", "sound": "der", "meaning": "the" },
+        { "word": "גערוך", "sound": "geruch", "meaning": "smell" },
+        { "word": "איז", "sound": "iz", "meaning": "is" },
+        { "word": "גוט", "sound": "gut", "meaning": "good" },
+        { "word": "און", "sound": "un", "meaning": "and" },
+        { "word": "יס", "sound": "zis", "meaning": "sweet" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "די", "sound": "di", "meaning": "the" },
+        { "word": "משפּחה", "sound": "mishpokhe", "meaning": "family" },
+        { "word": "עסט", "sound": "est", "meaning": "eats" },
+        { "word": "צוזאַמען", "sound": "tzuzamen", "meaning": "together" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    }
+  }
+}

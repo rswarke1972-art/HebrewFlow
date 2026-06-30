@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multilingual Compare | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2>Multilingual Compare</h2>
+  </div>
+
+  <div class="container">
+    <h1>Multilingual Compare 🌍</h1>
+    <p style="opacity: 0.8; font-size: 14px; margin-bottom: 20px;">
+      Compare greeting phrases in Hebrew and Yiddish side-by-side.
+    </p>
+
+    <!-- PHRASE CATEGORY -->
+    <div class="tense-buttons" style="margin-bottom: 20px;">
+      <button onclick="loadCategory('greetings')" id="btnGreetings">Greetings</button>
+      <button onclick="loadCategory('common')" id="btnCommon">Common Phrases</button>
+      <button onclick="loadCategory('numbers')" id="btnNumbers">Numbers</button>
+    </div>
+
+    <!-- COMPARISON TABLE -->
+    <div id="comparisonTable"></div>
+  </div>
+
+  <script>
+    const phrases = {
+      greetings: [
+        { hebrew: "שלום", yiddish: "שלום", english: "Hello/Peace" },
+        { hebrew: "תודה", yiddish: "דאַנקע", english: "Thank you" },
+        { hebrew: "בבקשה", yiddish: "ביטע", english: "Please" },
+        { hebrew: "כן", yiddish: "יא", english: "Yes" },
+        { hebrew: "לא", yiddish: "נײַן", english: "No" },
+        { hebrew: "בוקר טוב", yiddish: "גוט מאָרגן", english: "Good morning" },
+        { hebrew: "לילה טובה", yiddish: "א גוטע נאַכט", english: "Good night" }
+      ],
+      common: [
+        { hebrew: "איך", yiddish: "איך", english: "I" },
+        { hebrew: "אתה", yiddish: "דו", english: "You (masc)" },
+        { hebrew: "את", yiddish: "דו", english: "You (fem)" },
+        { hebrew: "הוא", yiddish: "ער", english: "He" },
+        { hebrew: "היא", yiddish: "זי", english: "She" },
+        { hebrew: "אנחנו", yiddish: "מיר", english: "We" },
+        { hebrew: "הם", yiddish: "זיי", english: "They" }
+      ],
+      numbers: [
+        { hebrew: "אחד", yiddish: "איינס", english: "One" },
+        { hebrew: "שתיים", yiddish: "צוויי", english: "Two" },
+        { hebrew: "שלושה", yiddish: "דריי", english: "Three" },
+        { hebrew: "ארבעה", yiddish: "פיר", english: "Four" },
+        { hebrew: "חמישה", yiddish: "פינף", english: "Five" },
+        { hebrew: "עשר", yiddish: "צען", english: "Ten" }
+      ]
+    };
+
+    function loadCategory(category) {
+      const table = document.getElementById("comparisonTable");
+      table.innerHTML = "";
+      
+      // Update button styles
+      const buttons = document.querySelectorAll(".tense-buttons button");
+      buttons.forEach(btn => {
+        btn.style.background = "rgba(30, 41, 59, 0.6)";
+        btn.style.color = "var(--text-primary)";
+      });
+      
+      const activeBtn = document.getElementById(`btn${category.charAt(0).toUpperCase() + category.slice(1)}`);
+      if (activeBtn) {
+        activeBtn.style.background = "#3b82f6";
+        activeBtn.style.color = "white";
+      }
+      
+      // Create table
+      const categoryPhrases = phrases[category];
+      
+      categoryPhrases.forEach(phrase => {
+        const card = document.createElement("div");
+        card.className = "viewer-card";
+        card.style.padding = "15px";
+        card.style.textAlign = "left";
+        card.innerHTML = `
+          <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; text-align: center;">
+            <div>
+              <h4 style="color: #38bdf8; margin: 0 0 5px 0;">Hebrew</h4>
+              <p style="font-size: 18px; font-weight: bold; color: white;">${phrase.hebrew}</p>
+            </div>
+            <div>
+              <h4 style="color: #f59e0b; margin: 0 0 5px 0;">Yiddish</h4>
+              <p style="font-size: 18px; font-weight: bold; color: white;">${phrase.yiddish}</p>
+            </div>
+            <div>
+              <h4 style="color: #22c55e; margin: 0 0 5px 0;">English</h4>
+              <p style="font-size: 16px; color: white;">${phrase.english}</p>
+            </div>
+          </div>
+        `;
+        table.appendChild(card);
+      });
+    }
+
+    function goBack() {
+      window.location.href = "index.html";
+    }
+
+    // Load default category
+    loadCategory("greetings");
+  </script>
+
+</body>
+</html>

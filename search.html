@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2 id="langTitle">Language</h2>
+  </div>
+
+  <div class="container">
+    <h1>Word Search 🔍</h1>
+    <p style="opacity: 0.8; font-size: 14px; margin-bottom: 20px;">
+      Search for words in the current language.
+    </p>
+
+    <input type="text" id="searchInput" class="search-input" placeholder="Search for a word..." onkeypress="if(event.key === 'Enter') performSearch()">
+    <button onclick="performSearch()" class="search-btn">Search</button>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="search.js"></script>
+
+  <script>
+    function goBack() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Support | HebrewFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2>Contact Support</h2>
+  </div>
+
+  <div class="container">
+    <h1>📩 Contact Support</h1>
+    <p style="opacity: 0.8; font-size: 14px; margin-bottom: 30px;">
+      Have questions or feedback? We'd love to hear from you!
+    </p>
+
+    <form class="contact-form" onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="contact-btn">Send Message</button>
+    </form>
+
+    <div id="result" style="margin-top: 20px;"></div>
+  </div>
+
+  <script>
+    function submitForm(event) {
+      event.preventDefault();
+      const result = document.getElementById("result");
+      result.innerHTML = "<p style='color: #22c55e;'>✓ Message sent successfully! We'll get back to you soon.</p>";
+      
+      // Clear form
+      document.querySelector(".contact-form").reset();
+      
+      // Hide message after 3 seconds
+      setTimeout(() => {
+        result.innerHTML = "";
+      }, 3000);
+    }
+
+    function goBack() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
